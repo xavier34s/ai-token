@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "https://openrouter.ai/api/v1/models",
- "usd": 0.92771178,
+ "usd": 0.94454302,
  "labs": [
   {
    "lab": "openai",
@@ -36,7 +36,7 @@
   {
    "lab": "mistralai",
    "models": 15,
-   "median": 0.15
+   "median": 0.2
   },
   {
    "lab": "z-ai",
@@ -537,8 +537,8 @@
    "id": "deepseek/deepseek-v4.1-flash",
    "name": "DeepSeek V4.1 Flash",
    "lab": "deepseek",
-   "in": 0.13,
-   "out": 0.59,
+   "in": 0.05,
+   "out": 0.24,
    "created": 1789021285
   },
   {
@@ -793,16 +793,16 @@
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Gemma 4 26B A4B ",
    "lab": "google",
-   "in": 0.0455,
-   "out": 0.221,
+   "in": 0.032878,
+   "out": 0.120553,
    "created": 1775227989
   },
   {
    "id": "google/gemma-4-31b-it",
    "name": "Gemma 4 31B",
    "lab": "google",
-   "in": 0.079,
-   "out": 0.132,
+   "in": 0.083,
+   "out": 0.14,
    "created": 1775148486
   },
   {
@@ -913,8 +913,8 @@
    "id": "meta-llama/llama-3.1-8b-instruct",
    "name": "Llama 3.1 8B Instruct",
    "lab": "meta",
-   "in": 0.02,
-   "out": 0.04,
+   "in": 0.05,
+   "out": 0.08,
    "created": 1721692800
   },
   {
@@ -1057,8 +1057,8 @@
    "id": "minimax/minimax-m3.1-flash",
    "name": "MiniMax M3.1 Flash",
    "lab": "minimax",
-   "in": 0.075,
-   "out": 0.3,
+   "in": 0.15,
+   "out": 0.6,
    "created": 1792379569
   },
   {
@@ -1097,16 +1097,16 @@
    "id": "mistralai/mistral-5-flash",
    "name": "Mistral 5 Flash",
    "lab": "mistralai",
-   "in": 0.084,
-   "out": 0.24,
+   "in": 0.168,
+   "out": 0.48,
    "created": 1797522689
   },
   {
    "id": "mistralai/mistral-5-nano",
    "name": "Mistral 5 Nano",
    "lab": "mistralai",
-   "in": 0.042,
-   "out": 0.12,
+   "in": 0.084,
+   "out": 0.24,
    "created": 1797522689
   },
   {
@@ -1929,8 +1929,8 @@
    "id": "qwen/qwen3-coder-30b-a3b-instruct",
    "name": "Qwen3 Coder 30B A3B Instruct",
    "lab": "qwen",
-   "in": 0.07,
-   "out": 0.28,
+   "in": 0.15,
+   "out": 0.6,
    "created": 1753972379
   },
   {
@@ -2222,6 +2222,14 @@
    "created": 1793818990
   },
   {
+   "id": "river/river-1-base",
+   "name": "River-1 Base",
+   "lab": "river",
+   "in": 0.5,
+   "out": 2.5,
+   "created": 1798811598
+  },
+  {
    "id": "sakana/fugu-max",
    "name": "Fugu Max",
    "lab": "sakana",
@@ -2398,6 +2406,14 @@
    "created": 1795562304
   },
   {
+   "id": "upstage/solar-mini4",
+   "name": "Solar Mini 4",
+   "lab": "upstage",
+   "in": 0.05,
+   "out": 0.2,
+   "created": 1790160358
+  },
+  {
    "id": "upstage/solar-pro-4-contributor",
    "name": "Solar Pro 4 Contributor",
    "lab": "upstage",
@@ -2553,8 +2569,8 @@
    "id": "z-ai/glm-5.1",
    "name": "GLM 5.1",
    "lab": "z-ai",
-   "in": 1.95,
-   "out": 6.2,
+   "in": 1.19,
+   "out": 3.74,
    "created": 1775578025
   },
   {
